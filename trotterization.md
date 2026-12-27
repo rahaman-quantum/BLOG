@@ -59,7 +59,7 @@ For $`k=2`$, $`u_2=0.41449`$ and $`1-4u_2=-0.65796`$. The middle step runs backw
 Childs, Su, Tran, Wiebe and Zhu derived bounds that depend on commutators instead of norms [4]. For the first-order formula,
 
 ```math
-\big\lVert S_1(t/r)^r-e^{-iHt}\big\rVert\le\frac{t^2}{2r}\sum_{l=1}^{L-1}\Big\lVert\Big[\sum_{m>l}H_m,\;H_l\Big]\Big\rVert ,
+\big\lVert S_1(t/r)^r-e^{-iHt}\big\rVert\le\frac{t^2}{2r}\sum_{l=1}^{L-1}\Big\lVert\Big[\sum_{m\gt l}H_m,\;H_l\Big]\Big\rVert ,
 ```
 
 and for two terms and the second-order formula,
@@ -166,13 +166,13 @@ A mapping must reproduce the anticommutation relations with Pauli operators. Eac
 
 ### Jordan-Wigner
 
-Qubit $`j`$ stores the occupation $`n_j`$ [12]. A string of $`Z`$ operators supplies the fermionic sign $`(-1)^{\sum_{k<j}n_k}`$:
+Qubit $`j`$ stores the occupation $`n_j`$ [12]. A string of $`Z`$ operators supplies the fermionic sign $`(-1)^{\sum_{k\lt j}n_k}`$:
 
 ```math
-a_j^\dagger=\Big(\prod_{k<j}Z_k\Big)\,\frac{X_j-iY_j}{2},\qquad a_j=\Big(\prod_{k<j}Z_k\Big)\,\frac{X_j+iY_j}{2},\qquad n_j=\frac{I-Z_j}{2}.
+a_j^\dagger=\Big(\prod_{k\lt j}Z_k\Big)\,\frac{X_j-iY_j}{2},\qquad a_j=\Big(\prod_{k\lt j}Z_k\Big)\,\frac{X_j+iY_j}{2},\qquad n_j=\frac{I-Z_j}{2}.
 ```
 
-For $`p<q`$ a hopping term becomes
+For $`p\lt q`$ a hopping term becomes
 
 ```math
 a_p^\dagger a_q+a_q^\dagger a_p=\frac12\Big(X_p\,Z_{p+1}\cdots Z_{q-1}\,X_q+Y_p\,Z_{p+1}\cdots Z_{q-1}\,Y_q\Big).
@@ -198,9 +198,9 @@ Qubit $`j`$ stores the parity of a set of modes defined by a binary tree [14, 13
 a_j^\dagger=\frac12\Big(X_{U(j)}\,X_j\,Z_{P(j)}-i\,X_{U(j)}\,Y_j\,Z_{\rho(j)}\Big),\qquad X_S=\prod_{k\in S}X_k .
 ```
 
-The update set $`U(j)`$ contains the qubits other than $`j`$ that store $`n_j`$. The parity set $`P(j)`$ contains the qubits whose sum is $`\sum_{k<j}n_k`$. The flip set $`F(j)`$ contains the qubits with $`n_j=q_j\oplus\sum_{k\in F(j)}q_k`$, and $`\rho(j)=P(j)`$ for even $`j`$ and $`\rho(j)=P(j)\setminus F(j)`$ for odd $`j`$. The qubit storing mode $`j`$ follows the Fenwick-tree rule: qubit $`j`$ stores $`n_k`$ for $`j-\mathrm{lowbit}(j+1)<k\le j`$ [15].
+The update set $`U(j)`$ contains the qubits other than $`j`$ that store $`n_j`$. The parity set $`P(j)`$ contains the qubits whose sum is $`\sum_{k\lt j}n_k`$. The flip set $`F(j)`$ contains the qubits with $`n_j=q_j\oplus\sum_{k\in F(j)}q_k`$, and $`\rho(j)=P(j)`$ for even $`j`$ and $`\rho(j)=P(j)\setminus F(j)`$ for odd $`j`$. The qubit storing mode $`j`$ follows the Fenwick-tree rule: qubit $`j`$ stores $`n_k`$ for $`j-\mathrm{lowbit}(j+1)\lt k\le j`$ [15].
 
-**Pauli weight.** The figure shows the weight of the Pauli strings of all hopping terms $`a_p^\dagger a_q+\mathrm{h.c.}`$, $`p<q`$, as a function of the number of modes:
+**Pauli weight.** The figure shows the weight of the Pauli strings of all hopping terms $`a_p^\dagger a_q+\mathrm{h.c.}`$, $`p\lt q`$, as a function of the number of modes:
 
 ![Largest and mean Pauli weight of hopping terms for Jordan-Wigner and Bravyi-Kitaev, 8 to 64 modes](images/trotterization-pauli-weight.png)
 
