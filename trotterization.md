@@ -289,7 +289,7 @@ for name, mapper in mappers.items():
 
 For four modes Bravyi-Kitaev brings no advantage. Its benefit grows with the number of modes, as the Pauli-weight figure shows. Installation: `pip install qiskit qiskit-nature pyscf`; PySCF runs on Linux and macOS.
 
-## 11. Beyond deterministic product formulas
+## 11. Further reading
 
 - **qDRIFT** samples terms with probability $`\lvert c_l\rvert/\lambda`$, $`\lambda=\sum_l\lvert c_l\rvert`$, and needs $`O(\lambda^2t^2/\varepsilon)`$ exponentials independent of $`L`$ [21].
 - **Multi-product formulas** combine expectation values from several step numbers to cancel leading error terms with shallow circuits [22].
