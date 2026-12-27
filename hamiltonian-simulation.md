@@ -53,7 +53,9 @@ An example is the Ising model of two spins in a transverse field:
 ```math
 H=-J\,Z_0Z_1-h\,(X_0+X_1).
 ```
-
+```math
+H=\begin{pmatrix}-J&-h&-h&0\\-h&J&0&-h\\-h&0&J&-h\\0&-h&-h&-J\end{pmatrix}.
+```
 The first term is the interaction of the two spins, and the second term is the effect of the field. The exponential of a single Pauli string is a simple circuit: $`e^{-i\theta X/2}`$ is the rotation gate $`R_X(\theta)`$, and $`e^{-i\theta ZZ/2}`$ is the gate $`R_{ZZ}(\theta)`$ [5].
 
 ## 4. Trotterization
