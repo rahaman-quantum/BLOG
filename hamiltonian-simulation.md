@@ -1,12 +1,10 @@
 # Hamiltonian Simulation: From Quantum Dynamics to Graph Problems
 
-// *Mostafizur Rahaman · December 2026*
 
 Atoms, molecules and magnets change with time according to the laws of quantum mechanics. **Hamiltonian simulation** is the task of computing this change with a quantum computer. The same method also applies to graphs and to optimization problems on graphs.
 
 This post introduces the subject from the beginning. Each term is defined when it first appears. 
 
-// The code is in the notebook [`hamiltonian_simulation_with_qiskit.ipynb`](https://github.com/rahaman-quantum/Hamiltonian-Simulation/blob/main/hamiltonian_simulation_with_qiskit.ipynb).
 
 ## 1. The qubit
 
