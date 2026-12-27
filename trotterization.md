@@ -176,10 +176,10 @@ A mapping must reproduce the anticommutation relations with Pauli operators. Eac
 
 ### Jordan-Wigner
 
-Qubit $j$ stores the occupation $n_j$ [12]. A string of $Z$ operators supplies the fermionic sign $(-1)^{\sum_{k<j}n_k}$:
+Qubit $j$ stores the occupation $n_j$ [12]. A string of $Z$ operators supplies the fermionic sign $(-1)^{\sum_{k \lt j} n_k}$:
 
 ```math
-a_j^\dagger=\Big(\prod_{k<j}Z_k\Big)\,\frac{X_j-iY_j}{2},\qquad a_j=\Big(\prod_{k<j}Z_k\Big)\,\frac{X_j+iY_j}{2},\qquad n_j=\frac{I-Z_j}{2}.
+a_j^\dagger=\Big(\prod_{k \lt j}Z_k\Big)\,\frac{X_j-iY_j}{2},\qquad a_j=\Big(\prod_{k \lt j}Z_k\Big)\,\frac{X_j+iY_j}{2},\qquad n_j=\frac{I-Z_j}{2}.
 ```
 
 For $p<q$ a hopping term becomes
