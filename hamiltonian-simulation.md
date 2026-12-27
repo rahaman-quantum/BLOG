@@ -177,7 +177,7 @@ The maximum cut has five edges. In an ideal simulation, a measurement of the opt
 
 This instance has only 32 bit strings and is solved at once by a classical computer. Whether QAOA can outperform the best classical algorithms on large problems is an open research question [18].
 
-## 10. A first program
+## 10. An example
 
 The program decomposes the adjacency matrix of the four-vertex cycle into Pauli strings and runs the quantum walk of Section 7 with Qiskit [19].
 
