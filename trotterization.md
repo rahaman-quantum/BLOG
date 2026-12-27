@@ -1,6 +1,6 @@
 # Trotterization of Spin and Fermionic Hamiltonians
 
-*Mostafizur Rahaman · December 2026*
+*Mostafizur Rahaman Laskar· December 2026*
 
 Product formulas are the most direct way to simulate quantum dynamics on a quantum computer. They need no ancilla qubits, and their circuits keep the locality of the Hamiltonian. This post presents the theory of Lie-Trotter and Suzuki-Trotter formulas, their error bounds, and their application to spin models and to fermionic Hamiltonians from physics and chemistry. Fermionic systems require a mapping to qubits, and the Jordan-Wigner, parity and Bravyi-Kitaev mappings are derived and compared.
 
