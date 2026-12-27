@@ -100,7 +100,7 @@ with $V=H$ for $X$ and $V=R_x(\pi/2)$ for $Y$. A string of weight $w$ (number of
 
 ## 5. Spin Hamiltonians
 
-Spin-$\tfrac12$ models act directly on qubits. Two standard examples on a chain:
+Spin-$`\frac{1}{2}`$ models act directly on qubits. Two standard examples on a chain:
 
 ```math
 H_{\mathrm{TFIM}}=-J\sum_{j}Z_jZ_{j+1}-h\sum_jX_j ,\qquad
